@@ -1,5 +1,8 @@
 # OnCue changelog
 
+## 1.2.6 (20) · 2026-11-29
+The shortcut that joins your meeting (⌃⌘J) can now be changed in Settings → General, and Settings warns you if another app already uses it.
+
 ## 1.2.5 (19) · 2026-11-28
 Copying a meeting link or everyone's times now confirms with a small toast, meeting rows highlight as you hover, and About says plainly that everything stays on your Mac.
 

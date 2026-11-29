@@ -8,6 +8,16 @@
     <description>Updates for OnCue, downloaded from sage7.ai.</description>
     <language>en</language>
     <item>
+      <title>OnCue 1.2.6</title>
+      <pubDate>Sun, 29 Nov 2026 02:57:39 -0600</pubDate>
+      <sparkle:version>20</sparkle:version>
+      <sparkle:shortVersionString>1.2.6</sparkle:shortVersionString>
+      <sparkle:minimumSystemVersion>14.0</sparkle:minimumSystemVersion>
+      <description><![CDATA[<p>The shortcut that joins your meeting (⌃⌘J) can now be changed in Settings → General, and Settings warns you if another app already uses it.</p>]]></description>
+      <enclosure url="https://github.com/sage7-ai/sage7-artifactory/releases/download/oncue-1.2.6-20/OnCue-1.2.6-20.zip" type="application/octet-stream"
+        sparkle:edSignature="/TtxvHuT2mgArE2GbAFox7NcoFS+CQd6cteWlcE6lySz3xtQMGC3DAB/ICDJA+CQ2Z045/NPhkssNmv0cWuZDQ==" length="1928076" />
+    </item>
+    <item>
       <title>OnCue 1.2.5</title>
       <pubDate>Sat, 28 Nov 2026 18:13:14 -0600</pubDate>
       <sparkle:version>19</sparkle:version>
