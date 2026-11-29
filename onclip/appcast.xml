@@ -8,6 +8,16 @@
     <description>Updates for OnClip, downloaded from sage7.ai.</description>
     <language>en</language>
     <item>
+      <title>OnClip 1.0.3</title>
+      <pubDate>Sun, 29 Nov 2026 11:39:04 -0600</pubDate>
+      <sparkle:version>4</sparkle:version>
+      <sparkle:shortVersionString>1.0.3</sparkle:shortVersionString>
+      <sparkle:minimumSystemVersion>14.0</sparkle:minimumSystemVersion>
+      <description><![CDATA[<p>Keep (Pro): star a caught secret to name it, tag it and keep it for good, in a new Kept tab. Add a secret by hand or import a .env file; values are never shown. Kept secrets open with Touch ID, sealed to your Mac's Secure Enclave.</p>]]></description>
+      <enclosure url="https://github.com/sage7-ai/sage7-artifactory/releases/download/onclip-1.0.3-4/OnClip-1.0.3-4.zip" type="application/octet-stream"
+        sparkle:edSignature="2bMWutjiHil0II9LH8NTGFlr9bdtMRRe4RnVWj8b1zoD9+U16ChehsGzG1VIir84mocWRJv6rvjs3JVG3CH9DA==" length="1861524" />
+    </item>
+    <item>
       <title>OnClip 1.0.2</title>
       <pubDate>Sun, 29 Nov 2026 02:56:28 -0600</pubDate>
       <sparkle:version>3</sparkle:version>

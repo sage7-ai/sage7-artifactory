@@ -1,5 +1,8 @@
 # OnClip changelog
 
+## 1.0.3 (4) · 2026-11-29
+Keep (Pro): star a caught secret to name it, tag it and keep it for good, in a new Kept tab. Add a secret by hand or import a .env file; values are never shown. Kept secrets open with Touch ID, sealed to your Mac's Secure Enclave.
+
 ## 1.0.2 (3) · 2026-11-29
 Secrets you copy are now sealed to a key in your Mac's Secure Enclave, so getting one back needs Touch ID or your password, enforced by macOS itself. The shortcut that opens OnClip (⌃⌘V) can now be changed in Settings → General.
 
