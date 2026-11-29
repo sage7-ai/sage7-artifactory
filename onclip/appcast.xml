@@ -8,6 +8,16 @@
     <description>Updates for OnClip, downloaded from sage7.ai.</description>
     <language>en</language>
     <item>
+      <title>OnClip 1.0.1</title>
+      <pubDate>Sat, 28 Nov 2026 18:11:56 -0600</pubDate>
+      <sparkle:version>2</sparkle:version>
+      <sparkle:shortVersionString>1.0.1</sparkle:shortVersionString>
+      <sparkle:minimumSystemVersion>14.0</sparkle:minimumSystemVersion>
+      <description><![CDATA[<p>About now matches OnCue's layout (version, edition, Website, Privacy and Support links), and Check for Updates sits next to the settings icon in the panel.</p>]]></description>
+      <enclosure url="https://github.com/sage7-ai/sage7-artifactory/releases/download/onclip-1.0.1-2/OnClip-1.0.1-2.zip" type="application/octet-stream"
+        sparkle:edSignature="gxuq7kllE0i8JOBEJZ1/ZEd17722rMp2M8MAtAWGZO8XnPE1uOPBpnMZDHSvpQfcFvQq7sW2+oAywhktab0BBQ==" length="1753768" />
+    </item>
+    <item>
       <title>OnClip 1.0</title>
       <pubDate>Wed, 25 Nov 2026 14:04:48 -0600</pubDate>
       <sparkle:version>1</sparkle:version>
