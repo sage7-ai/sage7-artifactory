@@ -8,6 +8,16 @@
     <description>Updates for OnClip, downloaded from sage7.ai.</description>
     <language>en</language>
     <item>
+      <title>OnClip 1.0.2</title>
+      <pubDate>Sun, 29 Nov 2026 02:56:28 -0600</pubDate>
+      <sparkle:version>3</sparkle:version>
+      <sparkle:shortVersionString>1.0.2</sparkle:shortVersionString>
+      <sparkle:minimumSystemVersion>14.0</sparkle:minimumSystemVersion>
+      <description><![CDATA[<p>Secrets you copy are now sealed to a key in your Mac's Secure Enclave, so getting one back needs Touch ID or your password, enforced by macOS itself. The shortcut that opens OnClip (⌃⌘V) can now be changed in Settings → General.</p>]]></description>
+      <enclosure url="https://github.com/sage7-ai/sage7-artifactory/releases/download/onclip-1.0.2-3/OnClip-1.0.2-3.zip" type="application/octet-stream"
+        sparkle:edSignature="a5ICeLG2MFRCgmP5s1qzVtfiwCsb/xd1i80/J0z8QgjYsIJkRnbw0ysI3Z45/TI7N25EeOZN3E9iLk3d98sZDw==" length="1789235" />
+    </item>
+    <item>
       <title>OnClip 1.0.1</title>
       <pubDate>Sat, 28 Nov 2026 18:11:56 -0600</pubDate>
       <sparkle:version>2</sparkle:version>
