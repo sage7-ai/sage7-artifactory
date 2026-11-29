@@ -1,5 +1,8 @@
 # OnClip changelog
 
+## 1.0.4 (5) · 2026-11-29
+Encrypted backups (Pro): Settings → Backups saves your kept secrets on a schedule to any folder, including iCloud Drive, Google Drive, Dropbox or OneDrive, encrypted with a passphrase only you know; restore them on any Mac. Also: the Touch ID dialog always comes to the front, and hovering near the bottom of the panel no longer scrolls the list.
+
 ## 1.0.3 (4) · 2026-11-29
 Keep (Pro): star a caught secret to name it, tag it and keep it for good, in a new Kept tab. Add a secret by hand or import a .env file; values are never shown. Kept secrets open with Touch ID, sealed to your Mac's Secure Enclave.
 

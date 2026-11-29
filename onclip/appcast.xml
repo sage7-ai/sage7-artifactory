@@ -8,6 +8,16 @@
     <description>Updates for OnClip, downloaded from sage7.ai.</description>
     <language>en</language>
     <item>
+      <title>OnClip 1.0.4</title>
+      <pubDate>Sun, 29 Nov 2026 16:14:46 -0600</pubDate>
+      <sparkle:version>5</sparkle:version>
+      <sparkle:shortVersionString>1.0.4</sparkle:shortVersionString>
+      <sparkle:minimumSystemVersion>14.0</sparkle:minimumSystemVersion>
+      <description><![CDATA[<p>Encrypted backups (Pro): Settings → Backups saves your kept secrets on a schedule to any folder, including iCloud Drive, Google Drive, Dropbox or OneDrive, encrypted with a passphrase only you know; restore them on any Mac. Also: the Touch ID dialog always comes to the front, and hovering near the bottom of the panel no longer scrolls the list.</p>]]></description>
+      <enclosure url="https://github.com/sage7-ai/sage7-artifactory/releases/download/onclip-1.0.4-5/OnClip-1.0.4-5.zip" type="application/octet-stream"
+        sparkle:edSignature="CHQ5AYDdGpbw9raTUkwRsxKlx1T/jUSnuGxOHn9AXmsLlRJ6H85Hhn2tOPtJJJLMLUtAK/l4H458+Eb9GhmrBw==" length="2007703" />
+    </item>
+    <item>
       <title>OnClip 1.0.3</title>
       <pubDate>Sun, 29 Nov 2026 11:39:04 -0600</pubDate>
       <sparkle:version>4</sparkle:version>
