@@ -1,5 +1,8 @@
 # OnCue changelog
 
+## 1.2.5 (19) · 2026-11-28
+Copying a meeting link or everyone's times now confirms with a small toast, meeting rows highlight as you hover, and About says plainly that everything stays on your Mac.
+
 ## 1.2.4 (18) · 2026-11-23
 The menu keeps your meetings in view: trial status and Unlock Pro now sit in a small pill at the bottom, and notices are one compact line.
 

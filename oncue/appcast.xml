@@ -8,6 +8,16 @@
     <description>Updates for OnCue, downloaded from sage7.ai.</description>
     <language>en</language>
     <item>
+      <title>OnCue 1.2.5</title>
+      <pubDate>Sat, 28 Nov 2026 18:13:14 -0600</pubDate>
+      <sparkle:version>19</sparkle:version>
+      <sparkle:shortVersionString>1.2.5</sparkle:shortVersionString>
+      <sparkle:minimumSystemVersion>14.0</sparkle:minimumSystemVersion>
+      <description><![CDATA[<p>Copying a meeting link or everyone's times now confirms with a small toast, meeting rows highlight as you hover, and About says plainly that everything stays on your Mac.</p>]]></description>
+      <enclosure url="https://github.com/sage7-ai/sage7-artifactory/releases/download/oncue-1.2.5-19/OnCue-1.2.5-19.zip" type="application/octet-stream"
+        sparkle:edSignature="aa21PnTZ/P4ngTwLszMmZzzuvlVV703mRRAGJfig/27I8jiffHBdg53DmNtZD66+SvxvF4Tc3EeKlnZBeTICAQ==" length="1910604" />
+    </item>
+    <item>
       <title>OnCue 1.2.4</title>
       <pubDate>Mon, 23 Nov 2026 12:08:47 -0600</pubDate>
       <sparkle:version>18</sparkle:version>
