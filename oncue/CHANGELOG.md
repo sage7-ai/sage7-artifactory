@@ -1,5 +1,8 @@
 # OnCue changelog
 
+## 1.2.7 (21) · 2026-11-30
+Licensing: when you activate a license key, OnCue now registers this Mac with sage7.ai once, so you can see and manage your Macs at sage7.ai/license. If that request fails, the key still works. The free trial's start date is also kept more reliably. No other changes.
+
 ## 1.2.6 (20) · 2026-11-29
 The shortcut that joins your meeting (⌃⌘J) can now be changed in Settings → General, and Settings warns you if another app already uses it.
 
