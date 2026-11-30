@@ -1,5 +1,8 @@
 # OnClip changelog
 
+## 1.0.5 (6) · 2026-11-30
+Licensing: when you activate a license key, OnClip now registers this Mac with sage7.ai once, so you can see and manage your Macs at sage7.ai/license. If that request fails, the key still works. The free trial's start date is also kept more reliably. No other changes.
+
 ## 1.0.4 (5) · 2026-11-29
 Encrypted backups (Pro): Settings → Backups saves your kept secrets on a schedule to any folder, including iCloud Drive, Google Drive, Dropbox or OneDrive, encrypted with a passphrase only you know; restore them on any Mac. Also: the Touch ID dialog always comes to the front, and hovering near the bottom of the panel no longer scrolls the list.
 

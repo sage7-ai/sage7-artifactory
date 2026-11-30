@@ -8,6 +8,16 @@
     <description>Updates for OnClip, downloaded from sage7.ai.</description>
     <language>en</language>
     <item>
+      <title>OnClip 1.0.5</title>
+      <pubDate>Mon, 30 Nov 2026 01:51:29 -0600</pubDate>
+      <sparkle:version>6</sparkle:version>
+      <sparkle:shortVersionString>1.0.5</sparkle:shortVersionString>
+      <sparkle:minimumSystemVersion>14.0</sparkle:minimumSystemVersion>
+      <description><![CDATA[<p>Licensing: when you activate a license key, OnClip now registers this Mac with sage7.ai once, so you can see and manage your Macs at sage7.ai/license. If that request fails, the key still works. The free trial's start date is also kept more reliably. No other changes.</p>]]></description>
+      <enclosure url="https://github.com/sage7-ai/sage7-artifactory/releases/download/onclip-1.0.5-6/OnClip-1.0.5-6.zip" type="application/octet-stream"
+        sparkle:edSignature="gkmcj8hS+zAQPzd8asszj+B0BfTYNmXO4O68XAgS+zItabhlHbSw6enn+EOXbfwWswimqLl9o/63fGnONeH3BQ==" length="2024641" />
+    </item>
+    <item>
       <title>OnClip 1.0.4</title>
       <pubDate>Sun, 29 Nov 2026 16:14:46 -0600</pubDate>
       <sparkle:version>5</sparkle:version>
