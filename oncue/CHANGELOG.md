@@ -1,5 +1,8 @@
 # OnCue changelog
 
+## 1.3.0 (22) · 2026-12-01
+Same version as the Mac App Store edition (1.3.0): same features on both. About no longer says 'no server' (this edition checks sage7.ai for updates and registers license keys). Install data in the Keychain is never replaced by another OnCue build.
+
 ## 1.2.7 (21) · 2026-11-30
 Licensing: when you activate a license key, OnCue now registers this Mac with sage7.ai once, so you can see and manage your Macs at sage7.ai/license. If that request fails, the key still works. The free trial's start date is also kept more reliably. No other changes.
 
