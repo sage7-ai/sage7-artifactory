@@ -8,6 +8,16 @@
     <description>Updates for OnClip, downloaded from sage7.ai.</description>
     <language>en</language>
     <item>
+      <title>OnClip 1.1.0</title>
+      <pubDate>Tue, 01 Dec 2026 18:34:09 -0600</pubDate>
+      <sparkle:version>7</sparkle:version>
+      <sparkle:shortVersionString>1.1.0</sparkle:shortVersionString>
+      <sparkle:minimumSystemVersion>14.0</sparkle:minimumSystemVersion>
+      <description><![CDATA[<p>Same version as the Mac App Store edition (1.1.0): same features on both. Keychain safety: the App Store and direct editions never prompt for, replace or delete each other's keys; reads never show a dialog. Includes the Secure Enclave vault, Keep and encrypted backups from 1.0.2–1.0.5.</p>]]></description>
+      <enclosure url="https://github.com/sage7-ai/sage7-artifactory/releases/download/onclip-1.1.0-7/OnClip-1.1.0-7.zip" type="application/octet-stream"
+        sparkle:edSignature="qADd0UKpSxjDz8wUqtRNMZomlevNqxw14l7lYWKWVT0ebfA8wtLwa+QwdmvDaGYgC7o0wHwOlUX452AusOpkDg==" length="2022160" />
+    </item>
+    <item>
       <title>OnClip 1.0.5</title>
       <pubDate>Mon, 30 Nov 2026 01:51:29 -0600</pubDate>
       <sparkle:version>6</sparkle:version>

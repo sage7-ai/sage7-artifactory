@@ -1,5 +1,8 @@
 # OnClip changelog
 
+## 1.1.0 (7) · 2026-12-01
+Same version as the Mac App Store edition (1.1.0): same features on both. Keychain safety: the App Store and direct editions never prompt for, replace or delete each other's keys; reads never show a dialog. Includes the Secure Enclave vault, Keep and encrypted backups from 1.0.2–1.0.5.
+
 ## 1.0.5 (6) · 2026-11-30
 Licensing: when you activate a license key, OnClip now registers this Mac with sage7.ai once, so you can see and manage your Macs at sage7.ai/license. If that request fails, the key still works. The free trial's start date is also kept more reliably. No other changes.
 
